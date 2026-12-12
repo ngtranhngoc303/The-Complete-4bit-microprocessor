@@ -1,0 +1,16 @@
+0 // LOAD ACC
+4 // value to load
+7 // DOUBLE
+2 // STOP
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
