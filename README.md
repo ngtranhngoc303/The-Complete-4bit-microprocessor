@@ -34,6 +34,3 @@ Adding an instruction only requires new microcode words in `rom_vals.hex`.
 The program loaded into RAM comes from `ram_vals.txt`; expected accumulator
 values are set in `micro_stim.v`.
 
-## Waveforms
-![STORE ACC](docs/waveform_store.png)
-![DOUBLE](docs/waveform_double.png)
